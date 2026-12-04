@@ -1,4 +1,4 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1972
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1973
 1917live.red
 1prime.ru
 24h.tv
@@ -1092,6 +1092,7 @@ patriarchia.ru
 payment.ru
 paywb.com
 paywb.ru
+payzonaecom.com
 penza.ru
 perekrestok.com
 perekrestok.ru
