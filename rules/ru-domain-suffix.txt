@@ -1,4 +1,4 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1973
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1981
 1917live.red
 1prime.ru
 24h.tv
@@ -85,6 +85,7 @@ albank.ru
 alefbank.com
 alfa.me
 alfabank.ru
+alfabank.sale
 alfabank.st
 alfadirect.ru
 algoritmika.org
@@ -412,6 +413,8 @@ eadaily.su
 eao.ru
 eaptechka.online
 ebs.ru
+edna.id
+edna.io
 edu-74.ru
 edu.ru
 edu22.info
@@ -803,6 +806,7 @@ kurganobl.ru
 kursk.ru
 kurskduma.ru
 kuzbank.ru
+kvantora.ai
 lamoda.ru
 lanta.ru
 lenobl.ru
@@ -1454,6 +1458,7 @@ t-investlab.ru
 t-j.ru
 t-ofp.ru
 t-pulse.ru
+t-static-wv.ru
 t-static.ru
 t-stekovka.ru
 t-tech.dev
@@ -1484,6 +1489,7 @@ taxiguru.org
 taxitax.org
 taxsee.com
 tb-esim.ru
+tb.ru
 tbank-online.com
 tbank.ru
 tconf.ru
@@ -1521,6 +1527,7 @@ tinsurance.ru
 tinsurancefuture.ru
 tips.tips
 tischenko.su
+tiwi.pro
 tkbbank.ru
 tmiaf.ru
 tochka-tech.com
@@ -1530,6 +1537,7 @@ tokenator.top
 tom.ru
 tomedu.ru
 tomsk.ru
+tomyo.app
 top-fwz1.mail.ru
 toyota-bank.ru
 tpension.ru
