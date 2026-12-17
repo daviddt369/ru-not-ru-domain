@@ -1,4 +1,5 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1983
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1985
+1440.space
 1917live.red
 1prime.ru
 24h.tv
@@ -640,6 +641,7 @@ ifconfig.me
 iguides.ru
 ilovesakura.ru
 iltumen.ru
+imob.is
 in-bank.ru
 ingobank.ru
 ingushetia.ru
