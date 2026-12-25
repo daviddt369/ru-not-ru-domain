@@ -1,4 +1,4 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1986
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1987
 1440.space
 1917live.red
 1prime.ru
@@ -339,6 +339,7 @@ de-rt.com
 de-rt.org
 de-rtnews.com
 de-rtnews.net
+delta-dubbing.online
 deltacredit.ru
 depository.ru
 derbent.ru
