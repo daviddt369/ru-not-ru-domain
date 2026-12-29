@@ -1,4 +1,4 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1987
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1995
 1440.space
 1917live.red
 1prime.ru
@@ -817,11 +817,13 @@ lenoblzaks.ru
 lenta.com
 lenta.tech
 lexgarant.com
+li.ru
 lifestyle-tec.ru
 ligadobra.ru
 ligastavok-csr.ru
 ligastavok.ru
 lipetsk.ru
+liveinternet.ru
 lockobank.ru
 log.dzen.ru
 lovina.app
@@ -847,6 +849,8 @@ mcc250.pub.3gppnetwork.org
 mcs.st
 mcx.ru
 medflex.ru
+mediametrics.ru
+mediascope.net
 medlock.ru
 medrocket.me
 medrocket.ru
@@ -1029,6 +1033,7 @@ okl.lt
 oknovrossiu.ru
 okolo.app
 oktadm.ru
+omgtu.ru
 oms.karelia.ru
 omsk.ru
 omskportal.ru
@@ -1534,6 +1539,7 @@ tischenko.su
 tiwi.pro
 tkbbank.ru
 tmiaf.ru
+tns-counter.ru
 tochka-tech.com
 tochka.com
 tok.media
@@ -1876,6 +1882,8 @@ xn--p1acf
 xn--p1ai
 ya.cc
 yadi.sk
+yadro.com
+yadro.ru
 yads.tech
 yakutia.ru
 yamal.ru
