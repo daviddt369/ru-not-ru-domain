@@ -1,4 +1,4 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1995
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1996
 1440.space
 1917live.red
 1prime.ru
@@ -1687,6 +1687,7 @@ vlb100.ru
 vlbb.ru
 vlc.ru
 vmailru.net
+vneshtbank.ru
 volgadmin.ru
 volganet.net
 volgoduma.ru
