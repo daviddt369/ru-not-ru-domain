@@ -1,4 +1,4 @@
-# RU domain suffixes; source Alpaca geosite + overrides; entries=1996
+# RU domain suffixes; source Alpaca geosite + overrides; entries=1997
 1440.space
 1917live.red
 1prime.ru
@@ -1561,6 +1561,7 @@ trudvsem.ru
 tsaritsyn.ru
 tsbnk.ru
 tsk.ru
+tt.ru
 tula.ru
 tularegion.ru
 turbopages.org
